@@ -1,0 +1,21 @@
+# Primordial Shrine — creative and engineering direction
+
+## Visual contract
+Pure black, platinum silver, original anonymous upper-body silhouette. White buttoned shirt with black grid checks and rolled-up sleeves. No visible flesh or identifiable face; never frame below the shirt hem. No gate, Enter button, generic HUD, or decorative noise.
+
+## Opening and scroll
+Hands first, anatomically distinct fingers in a symmetrical sign; reveal chest and lowered head. Original voice says “Primordial Shrine”; silver-white eyes illuminate afterward. Provide accessible audio opt-in where autoplay is blocked. Scroll releases hands, lowers arms, turns the body toward its anatomical right (viewer left), lifts the head and follows upward with camera. Stop freezes; reverse scroll reverses. No idle motion.
+
+## Techniques
+Absolute Analysis, Absolute Adaptation, Dismantle, Resurrect, Fūga, Hyōga, Energy Manipulation. Original silver geometric symbols and smoked-glass boards around the silhouette. Skill mappings remain provisional until supported by real project evidence.
+
+## Roadmap
+1. Foundation and asset contracts.
+2. Opening silhouette and approved reference frames.
+3. Reversible scroll choreography.
+4. Technique symbols and manifestations.
+5. Skill boards grounded in actual projects.
+6. Functional 3D demonstrations.
+7. Accessibility, performance and deployment.
+
+Original assets only; no copied anime imagery, audio or logos. Review each scene before advancing.
