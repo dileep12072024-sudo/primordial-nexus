@@ -1,15 +1,16 @@
 {
   "version": 1,
   "phase": {
-    "number": "01",
-    "title": "Project foundation",
-    "description": "Foundation implemented and verified. Original character reference review is pending."
+    "number": "02",
+    "title": "Reference review and character prototype",
+    "description": "Awaiting reference video access and original character visual approval."
   },
   "plans": [],
   "prompts": [
     "content/projects/primordial-shrine/phase-00.json",
     "content/projects/primordial-shrine/phase-01.json",
-    "content/projects/primordial-shrine/phase-01a.json"
+    "content/projects/primordial-shrine/phase-01a.json",
+    "content/projects/primordial-shrine/phase-02.json"
   ],
   "assets": [
     {
