@@ -13,6 +13,7 @@
     }
   ],
   "prompts": [
+    "content/projects/primordial-shrine/phase-00.json",
     "content/projects/primordial-shrine/phase-01.json"
   ],
   "assets": [],
