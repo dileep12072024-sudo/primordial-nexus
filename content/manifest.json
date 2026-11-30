@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "phase": {"number":"01","title":"Workspace foundation","description":"Establish the shared workspace, review the publishing flow, and prepare the first project materials."},
+  "plans":[{"title":"Workspace master plan","date":"2026-11-30","file":"content/plans/foundation.md"}],
+  "prompts":["content/prompts/review.json"],
+  "assets":[],
+  "storyboard":[],
+  "tasks":["content/tasks/foundation.json"],
+  "reports":[{"title":"Foundation implementation","date":"2026-11-30","file":"content/reports/foundation.md"}],
+  "discussions":[{"title":"Review the initial workspace","issue":1}]
+}

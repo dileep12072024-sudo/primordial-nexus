@@ -1,0 +1,29 @@
+name: Create project
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Unique project ID (lowercase letters, numbers, hyphens)
+        required: true
+      title:
+        description: Public project name
+        required: true
+permissions:
+  contents: write
+jobs:
+  create:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add workspace
+        env:
+          SLUG: ${{ inputs.slug }}
+          TITLE: ${{ inputs.title }}
+        run: |
+          python3 scripts/create-project.py "$SLUG" "$TITLE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content
+          git commit -m "Create project $SLUG"
+          git push origin HEAD:main

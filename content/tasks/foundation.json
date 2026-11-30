@@ -1,0 +1,6 @@
+[
+ {"title":"Build the workspace interface","status":"Completed","owner":"Codex"},
+ {"title":"Document the publishing workflow","status":"Completed","owner":"Codex"},
+ {"title":"Review the workspace foundation","status":"Review required","owner":"User"},
+ {"title":"Select the first project materials","status":"Pending","owner":"User"}
+]
