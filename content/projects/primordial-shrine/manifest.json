@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "phase": {
+    "number": "01",
+    "title": "Project foundation",
+    "description": "Establish the cinematic rendering architecture and asset contracts."
+  },
+  "plans": [
+    {
+      "title": "Creative and engineering master plan",
+      "date": "2026-11-30",
+      "file": "content/projects/primordial-shrine/plan.md"
+    }
+  ],
+  "prompts": [
+    "content/projects/primordial-shrine/phase-01.json"
+  ],
+  "assets": [],
+  "storyboard": [],
+  "tasks": [
+    "content/projects/primordial-shrine/tasks.json"
+  ],
+  "reports": [],
+  "discussions": []
+}
