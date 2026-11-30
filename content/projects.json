@@ -1,10 +1,5 @@
 [
   {
-    "id": "foundation",
-    "name": "Workspace foundation",
-    "manifest": "content/manifest.json"
-  },
-  {
     "id": "primordial-shrine",
     "name": "Primordial Shrine",
     "manifest": "content/projects/primordial-shrine/manifest.json"
