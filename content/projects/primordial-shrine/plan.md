@@ -22,3 +22,7 @@ Original assets only; no copied anime imagery, audio or logos. Review each scene
 
 ## Approved artistic direction — Illustrated Cinematic Realism
 Target 60% cinematic realism and 40% anime-inspired illustration as an artistic balance, not literal shader opacity. Preserve realistic anatomy, movement, original silhouette, black/platinum palette and established camera choreography. Use selective ink contours, expressive shadow shapes, stylized fabric and illustrated energy accents. Suggested per-asset intensity: character 40%, hands 30%, clothing 40%, technique effects 60%, environment 40%, skill boards 20%. These individual values are provisional. Validate on one original character concept before expanding. Avoid copying reference artwork. Keep Phase 1 technical scope unchanged; implement visual treatment only after reference review.
+
+
+## Execution protocol
+Treat the Master Plan as the permanent project specification. Execute only the current approved phase. Do not implement future phases without approval. After execution, run required tests, commit and push implementation to the portfolio repository, and publish a dated progress report in Primordial Nexus with commit reference, changed files, test/build results, visual evidence where applicable, and blockers. Do not claim success for unverified work. If repository access or publishing is unavailable, report the blocker.

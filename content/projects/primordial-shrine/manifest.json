@@ -3,7 +3,7 @@
   "phase": {
     "number": "01",
     "title": "Project foundation",
-    "description": "Establish the cinematic rendering architecture and asset contracts."
+    "description": "Foundation implemented and verified. Original character reference review is pending."
   },
   "plans": [
     {
@@ -16,11 +16,32 @@
     "content/projects/primordial-shrine/phase-00.json",
     "content/projects/primordial-shrine/phase-01.json"
   ],
-  "assets": [],
+  "assets": [
+    {
+      "title": "Phase 01 viewport — desktop",
+      "description": "Production browser capture at 960 × 600. Every pixel verified as pure black.",
+      "category": "Engineering evidence",
+      "type": "image",
+      "file": "assets/images/primordial-shrine/shrine-desktop.png"
+    },
+    {
+      "title": "Phase 01 viewport — mobile",
+      "description": "Production browser capture at 390 × 844. Every pixel verified as pure black.",
+      "category": "Engineering evidence",
+      "type": "image",
+      "file": "assets/images/primordial-shrine/shrine-mobile.png"
+    }
+  ],
   "storyboard": [],
   "tasks": [
     "content/projects/primordial-shrine/tasks.json"
   ],
-  "reports": [],
+  "reports": [
+    {
+      "title": "Phase 01 — Foundation verification",
+      "date": "2026-11-30",
+      "file": "content/projects/primordial-shrine/reports/2026-11-30-phase-01.md"
+    }
+  ],
   "discussions": []
 }
