@@ -1,0 +1,8 @@
+{
+  "title": "Phase 01 — Project foundation",
+  "phase": "01",
+  "description": "Build the rendering foundation without substitute artwork.",
+  "prompt": "Implement Phase 1 only for Primordial Shrine in a separate portfolio project, not in the Nexus application. Inspect existing files before modifying anything. Use React, TypeScript, Vite, Three.js/React Three Fiber and GSAP ScrollTrigger where compatible. Establish modular scene, camera, scroll timeline, asset registry and accessible audio controls. Create a pure black initial viewport. Use clearly labeled development-only placeholders; do not generate substitute character artwork or invent achievements. Build a deterministic scroll timeline with no smoothing lag, idle animation or autonomous movement after the opening; support reverse scroll and reduced motion. Document asset requirements, run typecheck and production build, and report results and blockers in Nexus. Do not advance to Phase 2 until visual references are reviewed.",
+  "date": "2026-11-30",
+  "status": "Pending"
+}
