@@ -31,6 +31,10 @@ During a requested session, ChatGPT with repository write access can publish pla
 
 ## Local preview and deployment
 
-Run `python3 -m http.server 8000` in the repository, then open http://localhost:8000. No application build or package install is required. Choose **Settings → Pages → GitHub Actions** for deployment. The publish workflow includes only site files. Keep all repository content suitable for public viewing.
+Run `python3 scripts/preview.py` in the repository, then open http://127.0.0.1:8152. No application build or package install is required. Choose **Settings → Pages → GitHub Actions** for deployment. The publish workflow includes only site files. Keep all repository content suitable for public viewing.
 
 Marked and DOMPurify are bundled with their licenses under scripts/vendor.
+
+## Private media
+
+The Asset Library combines committed project material with a separately authenticated private library when the API is configured. Set up local or hosted service using [the private media guide](media/README.md). Uploaded originals stay outside Git. Use the provided preview script to serve only the public Pages files.
