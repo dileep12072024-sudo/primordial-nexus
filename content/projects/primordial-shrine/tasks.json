@@ -22,11 +22,26 @@
   {
     "title": "Review original reference images",
     "owner": "User / ChatGPT",
+    "status": "Completed"
+  },
+  {
+    "title": "Review the portrait-driven camera study",
+    "owner": "User",
+    "status": "Review required"
+  },
+  {
+    "title": "Verify private image and video lifecycle locally",
+    "owner": "Codex",
+    "status": "Completed"
+  },
+  {
+    "title": "Confirm hosted R2 availability and cost limits",
+    "owner": "User",
     "status": "Pending"
   },
   {
-    "title": "Review the original character concept, hand sign and camera study",
+    "title": "Supply identity-matched rig and original voice recording",
     "owner": "User",
-    "status": "Review required"
+    "status": "Pending"
   }
 ]

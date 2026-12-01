@@ -1,5 +1,7 @@
 # Phase 02 · Character and camera review
-**Decision requested:** review one original character concept, its hand pose, and the three camera framings. The portfolio remains at the verified Phase 01 foundation while this decision is open.
+**Archived engineering study.** The later primary portrait supersedes this visual concept. For current work, open the December 1 morning handoff.
+
+**Original decision requested:** review one original character concept, its hand pose, and the three camera framings. The portfolio remains at the verified Phase 01 foundation while this decision is open.
 
 [Character concept](https://dileep12072024-sudo.github.io/primordial-nexus/assets/images/primordial-shrine/review-02/character-concept.png) · [Scroll the camera study](https://dileep12072024-sudo.github.io/primordial-nexus/assets/models/primordial-shrine/camera-study/) · [Watch the original five-second parallax sample](https://dileep12072024-sudo.github.io/primordial-nexus/assets/models/primordial-shrine/camera-study/parallax.mp4)
 

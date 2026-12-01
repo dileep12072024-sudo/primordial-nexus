@@ -2,8 +2,8 @@
   "version": 1,
   "phase": {
     "number": "02",
-    "title": "Reference review and character prototype",
-    "description": "Original character and perspective camera study ready for user review."
+    "title": "Cinematic portrait review",
+    "description": "Private portrait viewer verified on desktop and mobile. See the morning handoff for evidence and production requirements."
   },
   "plans": [],
   "prompts": [
@@ -26,62 +26,6 @@
       "category": "Engineering evidence",
       "type": "image",
       "file": "assets/images/primordial-shrine/shrine-mobile.png"
-    },
-    {
-      "title": "Character concept · proposed look",
-      "description": "Original illustrated cinematic concept. Review the fingertip steeple, fabric and silhouette.",
-      "category": "Phase 02 review",
-      "type": "image",
-      "file": "assets/images/primordial-shrine/review-02/character-concept.png"
-    },
-    {
-      "title": "Opening · hands",
-      "description": "72 mm perspective camera blockout.",
-      "category": "Phase 02 review",
-      "type": "image",
-      "file": "assets/images/primordial-shrine/review-02/hands.png"
-    },
-    {
-      "title": "Reveal · chest",
-      "description": "55 mm chest composition before the lateral truck.",
-      "category": "Phase 02 review",
-      "type": "image",
-      "file": "assets/images/primordial-shrine/review-02/chest.png"
-    },
-    {
-      "title": "Reveal · lateral offset",
-      "description": "Same orientation and focal length after the lateral truck.",
-      "category": "Phase 02 review",
-      "type": "image",
-      "file": "assets/images/primordial-shrine/review-02/offset.png"
-    },
-    {
-      "title": "Upper body · three-quarter offset",
-      "description": "52 mm upper-body study with a slight off-axis view.",
-      "category": "Phase 02 review",
-      "type": "image",
-      "file": "assets/images/primordial-shrine/review-02/bust.png"
-    },
-    {
-      "title": "Mobile · hands",
-      "description": "Opening camera crop at a 390 × 844 viewport.",
-      "category": "Phase 02 review",
-      "type": "image",
-      "file": "assets/images/primordial-shrine/review-02/mobile-hands.png"
-    },
-    {
-      "title": "Mobile · upper body",
-      "description": "Upper-body camera crop at a 390 × 844 viewport.",
-      "category": "Phase 02 review",
-      "type": "image",
-      "file": "assets/images/primordial-shrine/review-02/mobile-bust.png"
-    },
-    {
-      "title": "Camera parallax sample",
-      "description": "Original silent clip from the 3D scroll study. The review report links to the interactive version.",
-      "category": "Phase 02 review",
-      "type": "other",
-      "file": "assets/models/primordial-shrine/camera-study/parallax.mp4"
     }
   ],
   "storyboard": [],
@@ -89,6 +33,11 @@
     "content/projects/primordial-shrine/tasks.json"
   ],
   "reports": [
+    {
+      "title": "Morning handoff — cinematic portrait and private media",
+      "date": "2026-12-01",
+      "file": "content/projects/primordial-shrine/reports/2026-12-01-morning-handoff.md"
+    },
     {
       "title": "Phase 01 — Foundation verification",
       "date": "2026-11-30",
