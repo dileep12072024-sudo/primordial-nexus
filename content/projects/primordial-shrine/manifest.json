@@ -2,8 +2,8 @@
   "version": 1,
   "phase": {
     "number": "02",
-    "title": "Cinematic portrait review",
-    "description": "Private portrait viewer verified on desktop and mobile. See the morning handoff for evidence and production requirements."
+    "title": "Opening hand-sign sequence",
+    "description": "Fingertip contact, replay and refresh verification. Open the latest gesture report for the existing Shrine link."
   },
   "plans": [],
   "prompts": [
@@ -33,6 +33,11 @@
     "content/projects/primordial-shrine/tasks.json"
   ],
   "reports": [
+    {
+      "title": "Opening gesture — fingertip contact and main-page playback",
+      "date": "2026-12-01",
+      "file": "content/projects/primordial-shrine/reports/2026-12-01-gesture.md"
+    },
     {
       "title": "Morning handoff — cinematic portrait and private media",
       "date": "2026-12-01",
