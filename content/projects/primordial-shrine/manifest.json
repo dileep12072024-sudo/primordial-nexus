@@ -2,8 +2,8 @@
   "version": 1,
   "phase": {
     "number": "02",
-    "title": "Opening hand-sign sequence",
-    "description": "Fingertip contact, replay and refresh verification. Open the latest gesture report for the existing Shrine link."
+    "title": "Original shadow acting study",
+    "description": "Review the public cel animation, fixed-camera poses and playback checks in the latest report."
   },
   "plans": [],
   "prompts": [
@@ -13,6 +13,13 @@
     "content/projects/primordial-shrine/phase-02.json"
   ],
   "assets": [
+    {
+      "title": "Shadow acting study — fixed-camera poses",
+      "description": "Read left to right, then top to bottom. The fixed camera isolates the reach, contact, release and head turn.",
+      "category": "Animation evidence",
+      "type": "image",
+      "file": "assets/images/primordial-shrine/2026-12-06-acting.jpg"
+    },
     {
       "title": "Phase 01 viewport — desktop",
       "description": "Production browser capture at 960 × 600. Every pixel verified as pure black.",
@@ -33,6 +40,11 @@
     "content/projects/primordial-shrine/tasks.json"
   ],
   "reports": [
+    {
+      "title": "Public shadow acting study and playback verification",
+      "date": "2026-12-06",
+      "file": "content/projects/primordial-shrine/reports/2026-12-06-shadow-acting.md"
+    },
     {
       "title": "Opening gesture — fingertip contact and main-page playback",
       "date": "2026-12-01",

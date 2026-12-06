@@ -43,5 +43,10 @@
     "title": "Supply identity-matched rig and original voice recording",
     "owner": "User",
     "status": "Pending"
+  },
+  {
+    "title": "Review the public cel acting study and timing of the release and turn",
+    "owner": "User",
+    "status": "Review required"
   }
 ]
